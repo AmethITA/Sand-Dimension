@@ -18,6 +18,8 @@ public final class ModCreativeTabs {
             .displayItems((params, output) -> {
                 output.accept(ModBlocks.SABBIA_COMPATTA);
                 output.accept(ModBlocks.DESERT_STONE);
+                output.accept(ModBlocks.YELLOW_DESERT_STONE);
+                output.accept(ModBlocks.ORANGE_DESERT_STONE);
             })
             .build();
 
