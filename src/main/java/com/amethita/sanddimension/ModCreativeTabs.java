@@ -20,6 +20,8 @@ public final class ModCreativeTabs {
                 output.accept(ModBlocks.DESERT_STONE);
                 output.accept(ModBlocks.YELLOW_DESERT_STONE);
                 output.accept(ModBlocks.ORANGE_DESERT_STONE);
+                output.accept(ModItems.SOLARITE_INGOT);
+                output.accept(ModItems.SOLARITE_NUGGET);
             })
             .build();
 
