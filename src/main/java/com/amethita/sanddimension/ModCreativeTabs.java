@@ -22,6 +22,7 @@ public final class ModCreativeTabs {
                 output.accept(ModBlocks.ORANGE_DESERT_STONE);
                 output.accept(ModItems.SOLARITE_INGOT);
                 output.accept(ModItems.SOLARITE_NUGGET);
+                output.accept(ModItems.SOLARITE_UPGRADE_SMITHING_TEMPLATE);
             })
             .build();
 

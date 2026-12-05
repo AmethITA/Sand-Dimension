@@ -5,5 +5,10 @@
   "block.sand_dimension.orange_desert_stone": "Orange Desert Stone",
   "item.sand_dimension.solarite_ingot": "Solarite Ingot",
   "item.sand_dimension.solarite_nugget": "Solarite Nugget",
-  "itemGroup.sand_dimension.sand_dimension": "Sand Dimension"
+  "itemGroup.sand_dimension.sand_dimension": "Sand Dimension",
+  "item.sand_dimension.solarite_upgrade_smithing_template": "Solarite Upgrade Smithing Template",
+  "item.sand_dimension.solarite_upgrade_smithing_template.applies_to": "Diamond equipment",
+  "item.sand_dimension.solarite_upgrade_smithing_template.ingredients": "Solarite Ingot",
+  "item.sand_dimension.solarite_upgrade_smithing_template.base_slot_description": "Add diamond armor, weapon, or tool",
+  "item.sand_dimension.solarite_upgrade_smithing_template.additions_slot_description": "Add a Solarite Ingot"
 }

@@ -5,5 +5,10 @@
   "block.sand_dimension.orange_desert_stone": "Pietra del Deserto Arancione",
   "item.sand_dimension.solarite_ingot": "Lingotto di Solarite",
   "item.sand_dimension.solarite_nugget": "Pepita di Solarite",
-  "itemGroup.sand_dimension.sand_dimension": "Sand Dimension"
+  "itemGroup.sand_dimension.sand_dimension": "Sand Dimension",
+  "item.sand_dimension.solarite_upgrade_smithing_template": "Template di Forgiatura Potenziamento Solarite",
+  "item.sand_dimension.solarite_upgrade_smithing_template.applies_to": "Equipaggiamento in diamante",
+  "item.sand_dimension.solarite_upgrade_smithing_template.ingredients": "Lingotto di Solarite",
+  "item.sand_dimension.solarite_upgrade_smithing_template.base_slot_description": "Aggiungi armatura, arma o attrezzo in diamante",
+  "item.sand_dimension.solarite_upgrade_smithing_template.additions_slot_description": "Aggiungi un Lingotto di Solarite"
 }
