@@ -21,7 +21,7 @@ public final class ModBlocks {
     );
 
     public static final Block DESERT_STONE = register(
-            ModBlockItemIds.RED_STONE,
+            ModBlockItemIds.DESERT_STONE,
             Block::new,
             BlockBehaviour.Properties.of().strength(1.5F, 6.0F).sound(SoundType.STONE)
     );
