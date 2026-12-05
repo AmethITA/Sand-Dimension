@@ -15,7 +15,10 @@ public final class ModCreativeTabs {
     public static final CreativeModeTab SAND_DIMENSION = FabricCreativeModeTab.builder()
             .title(Component.translatable("itemGroup.sand_dimension.sand_dimension"))
             .icon(() -> new ItemStack(ModBlocks.SABBIA_COMPATTA))
-            .displayItems((params, output) -> output.accept(ModBlocks.SABBIA_COMPATTA))
+            .displayItems((params, output) -> {
+                output.accept(ModBlocks.SABBIA_COMPATTA);
+                output.accept(ModBlocks.RED_STONE);
+            })
             .build();
 
     public static void initialize() {

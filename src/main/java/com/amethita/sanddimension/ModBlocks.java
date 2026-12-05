@@ -20,6 +20,12 @@ public final class ModBlocks {
             BlockBehaviour.Properties.of().strength(0.8F).sound(SoundType.SAND)
     );
 
+    public static final Block RED_STONE = register(
+            ModBlockItemIds.RED_STONE,
+            Block::new,
+            BlockBehaviour.Properties.of().strength(1.5F, 6.0F).sound(SoundType.STONE)
+    );
+
     private static Block register(BlockItemId id,
             Function<BlockBehaviour.Properties, Block> blockFactory,
             BlockBehaviour.Properties properties) {
