@@ -26,6 +26,18 @@ public final class ModBlocks {
             BlockBehaviour.Properties.of().strength(1.5F, 6.0F).sound(SoundType.STONE)
     );
 
+    public static final Block YELLOW_DESERT_STONE = register(
+            ModBlockItemIds.YELLOW_DESERT_STONE,
+            Block::new,
+            BlockBehaviour.Properties.of().strength(1.5F, 6.0F).sound(SoundType.STONE)
+    );
+
+    public static final Block ORANGE_DESERT_STONE = register(
+            ModBlockItemIds.ORANGE_DESERT_STONE,
+            Block::new,
+            BlockBehaviour.Properties.of().strength(1.5F, 6.0F).sound(SoundType.STONE)
+    );
+
     private static Block register(BlockItemId id,
             Function<BlockBehaviour.Properties, Block> blockFactory,
             BlockBehaviour.Properties properties) {
