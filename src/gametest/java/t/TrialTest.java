@@ -41,7 +41,7 @@ public class TrialTest implements FabricClientGameTest {
         dieAndRespawn(c, w);
         Path world = w.getServer().computeOnServer(s -> s.getWorldPath(LevelResource.ROOT).toAbsolutePath().normalize());
         log("world exists before fail=" + Files.exists(world.resolve("level.dat")) + " " + world);
-        w.getServer().runCommand("kill @a");
+        w.getServer().runCommand("execute in sand_dimension:limbo run tp @a 20.5 80 20.5");
         c.waitFor(mc -> !Files.exists(world), 1200);
         log("world deleted=" + !Files.exists(world));
         c.waitTicks(40);
