@@ -5,6 +5,7 @@ import java.util.function.Function;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.references.BlockItemId;
+import net.minecraft.util.ColorRGBA;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
@@ -15,7 +16,7 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 public final class ModBlocks {
     public static final Block SABBIA_COMPATTA = register(
             ModBlockItemIds.SABBIA_COMPATTA,
-            properties -> new SandBlock(0xD8C18A, properties),
+            properties -> new SandBlock(new ColorRGBA(0xFFD8C18A), properties),
             BlockBehaviour.Properties.of().strength(0.8F).sound(SoundType.SAND)
     );
 
