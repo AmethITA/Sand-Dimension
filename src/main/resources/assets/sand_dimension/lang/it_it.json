@@ -3,5 +3,7 @@
   "block.sand_dimension.red_stone": "Pietra del Deserto",
   "block.sand_dimension.yellow_desert_stone": "Pietra del Deserto Gialla",
   "block.sand_dimension.orange_desert_stone": "Pietra del Deserto Arancione",
+  "item.sand_dimension.solarite_ingot": "Lingotto di Solarite",
+  "item.sand_dimension.solarite_nugget": "Pepita di Solarite",
   "itemGroup.sand_dimension.sand_dimension": "Sand Dimension"
 }
