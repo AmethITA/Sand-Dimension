@@ -13,16 +13,16 @@ public final class ModItems {
  public static final Item SOLARITE_INGOT=register(ModItemIds.SOLARITE_INGOT);
  public static final Item SOLARITE_NUGGET=register(ModItemIds.SOLARITE_NUGGET);
  public static final Item SOLARITE_UPGRADE_SMITHING_TEMPLATE=registerTemplate();
- public static final Item SOLARITE_HELMET=register(ModItemIds.SOLARITE_HELMET,p->p.humanoidArmor(ModMaterials.SOLARITE_ARMOR,ArmorType.HELMET));
- public static final Item SOLARITE_CHESTPLATE=register(ModItemIds.SOLARITE_CHESTPLATE,p->p.humanoidArmor(ModMaterials.SOLARITE_ARMOR,ArmorType.CHESTPLATE));
- public static final Item SOLARITE_LEGGINGS=register(ModItemIds.SOLARITE_LEGGINGS,p->p.humanoidArmor(ModMaterials.SOLARITE_ARMOR,ArmorType.LEGGINGS));
- public static final Item SOLARITE_BOOTS=register(ModItemIds.SOLARITE_BOOTS,p->p.humanoidArmor(ModMaterials.SOLARITE_ARMOR,ArmorType.BOOTS));
- public static final Item SOLARITE_SWORD=register(ModItemIds.SOLARITE_SWORD,p->p.sword(ModMaterials.SOLARITE_TOOL,3.0f,-2.4f));
- public static final Item SOLARITE_PICKAXE=register(ModItemIds.SOLARITE_PICKAXE,p->p.pickaxe(ModMaterials.SOLARITE_TOOL,1.0f,-2.8f));
- public static final Item SOLARITE_AXE=register(ModItemIds.SOLARITE_AXE,p->p.axe(ModMaterials.SOLARITE_TOOL,5.0f,-3.0f));
- public static final Item SOLARITE_SHOVEL=register(ModItemIds.SOLARITE_SHOVEL,p->p.shovel(ModMaterials.SOLARITE_TOOL,1.5f,-3.0f));
- public static final Item SOLARITE_HOE=register(ModItemIds.SOLARITE_HOE,p->p.hoe(ModMaterials.SOLARITE_TOOL,-4.0f,0.0f));
- public static final Item SOLARITE_SPEAR=register(ModItemIds.SOLARITE_SPEAR,p->p.spear(ModMaterials.SOLARITE_TOOL,2.8f,0.3f,1.4f,1.1f,2.0f,1.1f,0.15f,0.25f,0.45f));
+ public static final Item SOLARITE_HELMET=register(ModItemIds.SOLARITE_HELMET,p->p.humanoidArmor(ModMaterials.SOLARITE_ARMOR,ArmorType.HELMET).fireResistant());
+ public static final Item SOLARITE_CHESTPLATE=register(ModItemIds.SOLARITE_CHESTPLATE,p->p.humanoidArmor(ModMaterials.SOLARITE_ARMOR,ArmorType.CHESTPLATE).fireResistant());
+ public static final Item SOLARITE_LEGGINGS=register(ModItemIds.SOLARITE_LEGGINGS,p->p.humanoidArmor(ModMaterials.SOLARITE_ARMOR,ArmorType.LEGGINGS).fireResistant());
+ public static final Item SOLARITE_BOOTS=register(ModItemIds.SOLARITE_BOOTS,p->p.humanoidArmor(ModMaterials.SOLARITE_ARMOR,ArmorType.BOOTS).fireResistant());
+ public static final Item SOLARITE_SWORD=register(ModItemIds.SOLARITE_SWORD,p->p.sword(ModMaterials.SOLARITE_TOOL,3.0f,-2.4f).fireResistant());
+ public static final Item SOLARITE_PICKAXE=register(ModItemIds.SOLARITE_PICKAXE,p->p.pickaxe(ModMaterials.SOLARITE_TOOL,1.0f,-2.8f).fireResistant());
+ public static final Item SOLARITE_AXE=register(ModItemIds.SOLARITE_AXE,p->p.axe(ModMaterials.SOLARITE_TOOL,5.0f,-3.0f).fireResistant());
+ public static final Item SOLARITE_SHOVEL=register(ModItemIds.SOLARITE_SHOVEL,p->p.shovel(ModMaterials.SOLARITE_TOOL,1.5f,-3.0f).fireResistant());
+ public static final Item SOLARITE_HOE=register(ModItemIds.SOLARITE_HOE,p->p.hoe(ModMaterials.SOLARITE_TOOL,-4.0f,0.0f).fireResistant());
+ public static final Item SOLARITE_SPEAR=register(ModItemIds.SOLARITE_SPEAR,p->p.spear(ModMaterials.SOLARITE_TOOL,2.8f,0.3f,1.4f,1.1f,2.0f,1.1f,0.15f,0.25f,0.45f).fireResistant());
  private static Item register(ResourceKey<Item> id){return register(id,p->p);}
  private static Item register(ResourceKey<Item> id,UnaryOperator<Item.Properties> settings){Item item=new Item(settings.apply(new Item.Properties().setId(id)));Registry.register(BuiltInRegistries.ITEM,id,item);return item;}
  private static Item registerTemplate(){
