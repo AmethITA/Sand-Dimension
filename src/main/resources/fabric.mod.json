@@ -4,17 +4,26 @@
   "version": "${version}",
   "name": "Sand Dimension",
   "description": "A desert-themed Minecraft mod, starting with the Compact Sand block.",
-  "authors": ["AmethITA"],
-  "contact": { "sources": "https://github.com/AmethITA/Sand-Dimension" },
+  "authors": [
+    "AmethITA"
+  ],
+  "contact": {
+    "sources": "https://github.com/AmethITA/Sand-Dimension"
+  },
   "license": "All-Rights-Reserved",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.amethita.sanddimension.SandDimension"]
+    "main": [
+      "com.amethita.sanddimension.SandDimension"
+    ]
   },
   "depends": {
     "fabricloader": ">=0.20.1",
     "minecraft": "~26.3",
     "java": ">=25",
     "fabric-api": "*"
-  }
+  },
+  "mixins": [
+    "sand_dimension.mixins.json"
+  ]
 }
