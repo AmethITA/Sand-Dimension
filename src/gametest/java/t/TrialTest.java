@@ -31,7 +31,7 @@ public class TrialTest implements FabricClientGameTest {
             log("in limbo y=" + p.getY() + " mode=" + p.gameMode() + " ground=" + p.onGround() + " tags=" + p.entityTags());
         });
         var f = Parkour.finish();
-        w.getServer().runCommand("tp @a " + (f.getX() + 0.5) + " " + (f.getY() + 1) + " " + (f.getZ() + 0.5));
+        w.getServer().runCommand("execute in sand_dimension:limbo run tp @a " + (f.getX() + 0.5) + " " + (f.getY() + 1) + " " + (f.getZ() + 0.5));
         c.waitFor(mc -> mc.level != null && mc.level.dimension() == Level.OVERWORLD, 600);
         c.waitTicks(60);
         w.getServer().runOnServer(s -> {
