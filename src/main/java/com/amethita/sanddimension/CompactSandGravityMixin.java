@@ -7,9 +7,9 @@ import org.spongepowered.asm.mixin.injection.ModifyConstant;
 
 @Mixin(FallingBlockEntity.class)
 public abstract class CompactSandGravityMixin {
-    @ModifyConstant(method = "tick", constant = @Constant(doubleValue = -0.04))
+    @ModifyConstant(method = "getDefaultGravity", constant = @Constant(doubleValue = 0.04))
     private double sandDimension$slightlyFasterGravity(double gravity) {
         FallingBlockEntity entity = (FallingBlockEntity) (Object) this;
-        return entity.getBlockState().is(ModBlocks.SABBIA_COMPATTA) ? -0.045 : gravity;
+        return entity.getBlockState().is(ModBlocks.SABBIA_COMPATTA) ? 0.045 : gravity;
     }
 }
