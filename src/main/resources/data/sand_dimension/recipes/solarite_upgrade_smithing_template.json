@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "DTD",
+    "DSD"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "T": "sand_dimension:solarite_upgrade_smithing_template",
+    "S": "sand_dimension:sabbia_compatta"
+  },
+  "result": {
+    "id": "sand_dimension:solarite_upgrade_smithing_template",
+    "count": 2
+  }
+}
