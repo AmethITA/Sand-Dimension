@@ -11,6 +11,7 @@
     "sources": "https://github.com/AmethITA/Sand-Dimension"
   },
   "license": "All-Rights-Reserved",
+  "icon": "assets/sand_dimension/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
