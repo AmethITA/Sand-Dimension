@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.amethita.sanddimension",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "CompactSandGravityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
