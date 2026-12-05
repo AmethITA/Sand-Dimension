@@ -3,5 +3,7 @@
   "block.sand_dimension.red_stone": "Desert Stone",
   "block.sand_dimension.yellow_desert_stone": "Yellow Desert Stone",
   "block.sand_dimension.orange_desert_stone": "Orange Desert Stone",
+  "item.sand_dimension.solarite_ingot": "Solarite Ingot",
+  "item.sand_dimension.solarite_nugget": "Solarite Nugget",
   "itemGroup.sand_dimension.sand_dimension": "Sand Dimension"
 }
