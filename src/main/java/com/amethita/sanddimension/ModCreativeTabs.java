@@ -17,7 +17,7 @@ public final class ModCreativeTabs {
             .icon(() -> new ItemStack(ModBlocks.SABBIA_COMPATTA))
             .displayItems((params, output) -> {
                 output.accept(ModBlocks.SABBIA_COMPATTA);
-                output.accept(ModBlocks.RED_STONE);
+                output.accept(ModBlocks.DESERT_STONE);
             })
             .build();
 
