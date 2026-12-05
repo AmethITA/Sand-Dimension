@@ -1,5 +1,7 @@
 {
   "block.sand_dimension.sabbia_compatta": "Compact Sand",
   "block.sand_dimension.red_stone": "Desert Stone",
+  "block.sand_dimension.yellow_desert_stone": "Yellow Desert Stone",
+  "block.sand_dimension.orange_desert_stone": "Orange Desert Stone",
   "itemGroup.sand_dimension.sand_dimension": "Sand Dimension"
 }
