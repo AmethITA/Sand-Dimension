@@ -7,8 +7,18 @@
   "item.sand_dimension.solarite_nugget": "Solarite Nugget",
   "itemGroup.sand_dimension.sand_dimension": "Sand Dimension",
   "item.sand_dimension.solarite_upgrade_smithing_template": "Solarite Upgrade Smithing Template",
-  "item.sand_dimension.solarite_upgrade_smithing_template.applies_to": "Diamond equipment",
+  "item.sand_dimension.solarite_upgrade_smithing_template.applies_to": "Netherite equipment",
   "item.sand_dimension.solarite_upgrade_smithing_template.ingredients": "Solarite Ingot",
-  "item.sand_dimension.solarite_upgrade_smithing_template.base_slot_description": "Add diamond armor, weapon, or tool",
-  "item.sand_dimension.solarite_upgrade_smithing_template.additions_slot_description": "Add a Solarite Ingot"
+  "item.sand_dimension.solarite_upgrade_smithing_template.base_slot_description": "Add Netherite armor, weapon, or tool",
+  "item.sand_dimension.solarite_upgrade_smithing_template.additions_slot_description": "Add a Solarite Ingot",
+  "item.sand_dimension.solarite_helmet": "Solarite Helmet",
+  "item.sand_dimension.solarite_chestplate": "Solarite Chestplate",
+  "item.sand_dimension.solarite_leggings": "Solarite Leggings",
+  "item.sand_dimension.solarite_boots": "Solarite Boots",
+  "item.sand_dimension.solarite_sword": "Solarite Sword",
+  "item.sand_dimension.solarite_pickaxe": "Solarite Pickaxe",
+  "item.sand_dimension.solarite_axe": "Solarite Axe",
+  "item.sand_dimension.solarite_shovel": "Solarite Shovel",
+  "item.sand_dimension.solarite_hoe": "Solarite Hoe",
+  "item.sand_dimension.solarite_spear": "Solarite Spear"
 }

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "sand_dimension:solarite_upgrade_smithing_template",
+  "base": "minecraft:netherite_pickaxe",
+  "addition": "sand_dimension:solarite_ingot",
+  "result": {
+    "id": "sand_dimension:solarite_pickaxe"
+  }
+}

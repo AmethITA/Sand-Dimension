@@ -1,0 +1,19 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "sand_dimension:solarite"
+      }
+    ],
+    "humanoid_baby": [
+      {
+        "texture": "sand_dimension:solarite_baby"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "sand_dimension:solarite"
+      }
+    ]
+  }
+}
