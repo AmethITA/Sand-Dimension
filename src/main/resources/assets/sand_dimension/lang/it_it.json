@@ -1,5 +1,7 @@
 {
   "block.sand_dimension.sabbia_compatta": "Sabbia Compatta",
   "block.sand_dimension.red_stone": "Pietra del Deserto",
+  "block.sand_dimension.yellow_desert_stone": "Pietra del Deserto Gialla",
+  "block.sand_dimension.orange_desert_stone": "Pietra del Deserto Arancione",
   "itemGroup.sand_dimension.sand_dimension": "Sand Dimension"
 }
