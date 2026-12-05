@@ -8,14 +8,14 @@ import net.minecraft.references.BlockItemId;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.FallingBlock;
+import net.minecraft.world.level.block.SandBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 public final class ModBlocks {
     public static final Block SABBIA_COMPATTA = register(
             ModBlockItemIds.SABBIA_COMPATTA,
-            FallingBlock::new,
+            properties -> new SandBlock(0xD8C18A, properties),
             BlockBehaviour.Properties.of().strength(0.8F).sound(SoundType.SAND)
     );
 
