@@ -1,24 +1,6 @@
 {
-  "block.sand_dimension.sabbia_compatta": "Compact Sand",
-  "block.sand_dimension.red_stone": "Desert Stone",
-  "block.sand_dimension.yellow_desert_stone": "Yellow Desert Stone",
-  "block.sand_dimension.orange_desert_stone": "Orange Desert Stone",
-  "item.sand_dimension.solarite_ingot": "Solarite Ingot",
-  "item.sand_dimension.solarite_nugget": "Solarite Nugget",
-  "itemGroup.sand_dimension.sand_dimension": "Sand Dimension",
-  "item.sand_dimension.solarite_upgrade_smithing_template": "Solarite Upgrade Smithing Template",
-  "item.sand_dimension.solarite_upgrade_smithing_template.applies_to": "Netherite equipment",
-  "item.sand_dimension.solarite_upgrade_smithing_template.ingredients": "Solarite Ingot",
-  "item.sand_dimension.solarite_upgrade_smithing_template.base_slot_description": "Add Netherite armor, weapon, or tool",
-  "item.sand_dimension.solarite_upgrade_smithing_template.additions_slot_description": "Add a Solarite Ingot",
-  "item.sand_dimension.solarite_helmet": "Solarite Helmet",
-  "item.sand_dimension.solarite_chestplate": "Solarite Chestplate",
-  "item.sand_dimension.solarite_leggings": "Solarite Leggings",
-  "item.sand_dimension.solarite_boots": "Solarite Boots",
-  "item.sand_dimension.solarite_sword": "Solarite Sword",
-  "item.sand_dimension.solarite_pickaxe": "Solarite Pickaxe",
-  "item.sand_dimension.solarite_axe": "Solarite Axe",
-  "item.sand_dimension.solarite_shovel": "Solarite Shovel",
-  "item.sand_dimension.solarite_hoe": "Solarite Hoe",
-  "item.sand_dimension.solarite_spear": "Solarite Spear"
+  "sand_dimension.trial.title": "You died!",
+  "sand_dimension.trial.warning": "Finish the parkour to the gold blocks. If you fall or die, this world is DELETED forever.",
+  "sand_dimension.trial.completed": "Parkour complete! You are alive again.",
+  "sand_dimension.trial.failed": "You failed the parkour. The world has been deleted."
 }

@@ -30,3 +30,13 @@ java {
 jar {
     from("LICENSE") { rename { "${it}_${project.archives_base_name}" } }
 }
+
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = "sand_dimension_test"
+        enableGameTests = false
+        enableClientGameTests = true
+        eula = true
+    }
+}

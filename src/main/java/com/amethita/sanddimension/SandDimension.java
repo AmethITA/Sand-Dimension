@@ -15,8 +15,7 @@ public final class SandDimension implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        ModItems.initialize();
-        ModBlocks.initialize();
+        DeathTrial.initialize();
         LOGGER.info("Sand Dimension initialized!");
     }
 }

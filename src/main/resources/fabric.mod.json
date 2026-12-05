@@ -3,27 +3,16 @@
   "id": "sand_dimension",
   "version": "${version}",
   "name": "Sand Dimension",
-  "description": "A desert-themed Minecraft mod, starting with the Compact Sand block.",
-  "authors": [
-    "AmethITA"
-  ],
-  "contact": {
-    "sources": "https://github.com/AmethITA/Sand-Dimension"
-  },
+  "description": "Die, then beat the parkour to live again. Fail it and your world is permanently deleted.",
+  "authors": ["AmethITA"],
+  "contact": {"sources": "https://github.com/AmethITA/Sand-Dimension"},
   "license": "All-Rights-Reserved",
   "environment": "*",
-  "entrypoints": {
-    "main": [
-      "com.amethita.sanddimension.SandDimension"
-    ]
-  },
+  "entrypoints": {"main": ["com.amethita.sanddimension.SandDimension"]},
   "depends": {
-    "fabricloader": ">=0.20.1",
+    "fabricloader": ">=0.19.5",
     "minecraft": "~26.3",
     "java": ">=25",
     "fabric-api": "*"
-  },
-  "mixins": [
-    "sand_dimension.mixins.json"
-  ]
+  }
 }
